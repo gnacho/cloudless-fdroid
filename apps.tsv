@@ -1,0 +1,8 @@
+# One line per app: package, GitHub repository, SHA-256 of the certificate
+# every release of it is signed with. publish.sh refuses an APK whose package
+# is not listed here or whose signer differs: once a phone has installed an
+# APK signed with another key, no later release would update it.
+club.cloudless.allo	gnacho/allo	38869c15f1a548ad2440a617bf5a7f47941d41c3e8d989132d27c71675b81844
+app.ocnews	gnacho/ocnews-android	e09c5744dec59500271e097c8d0c9eb17de07dd842b66c12d100859a9561e0d7
+app.ocnotes	gnacho/ocnotes-android	22d571a3d25bf1b6800ff0bf28a0aba7ae1be84cd1b465ba18b93e0397ff6beb
+app.ocphotos	gnacho/ocphotos-android	88c9c32e27169c8f2d662a29c83ce5e5c2dd0341dcb47e32419186bcb76b2916

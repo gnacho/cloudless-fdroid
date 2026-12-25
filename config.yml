@@ -1,0 +1,26 @@
+# fdroidserver configuration of https://fdroid.cloudless.club/repo.
+# publish.sh copies this file into its working directory (outside git) and
+# runs `fdroid update` there. Nothing in it is secret: the keystore that signs
+# the index, and its passwords, are read from the environment.
+
+repo_url: https://fdroid.cloudless.club/repo
+repo_name: cloudless.club
+repo_description: >-
+  Android apps from cloudless.club, built and signed by their developer: free
+  software for people who keep their own data, most of them clients for a
+  self-hosted OpenCloud. https://fdroid.cloudless.club
+repo_icon: icon.png
+
+# Older versions are kept so a bad release can be rolled back from the client.
+archive_older: 3
+archive_url: https://fdroid.cloudless.club/archive
+archive_name: cloudless.club (archive)
+archive_description: Older versions of the apps in the cloudless.club repository.
+archive_icon: icon.png
+
+keystore: {env: CLOUDLESS_FDROID_KEYSTORE}
+repo_keyalias: cloudless-fdroid-repo
+keystorepass: {env: FDROID_KEY_STORE_PASS}
+keypass: {env: FDROID_KEY_PASS}
+
+make_current_version_link: false

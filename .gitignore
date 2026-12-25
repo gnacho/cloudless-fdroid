@@ -1,0 +1,6 @@
+*.apk
+*.jks
+*.keystore
+*.secrets
+keystore.properties
+__pycache__/

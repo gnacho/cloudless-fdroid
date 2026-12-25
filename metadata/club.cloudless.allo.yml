@@ -1,0 +1,13 @@
+# Texts, icon, screenshots and changelogs come from fastlane/metadata/android/
+# of gnacho/allo, which publish.sh copies next to this file.
+Categories:
+  - Connectivity
+  - Phone & SMS
+License: AGPL-3.0-or-later
+AuthorName: gnacho
+WebSite: https://allo.cloudless.club
+SourceCode: https://github.com/gnacho/allo
+IssueTracker: https://github.com/gnacho/allo/issues
+Changelog: https://github.com/gnacho/allo/releases
+
+AutoName: Allo

@@ -1,0 +1,90 @@
+# cloudless.club F-Droid repository
+
+The F-Droid repository of the cloudless.club Android apps, built and signed by
+their developer:
+
+| App | Source |
+|-----|--------|
+| Allo, a personal CRM | [gnacho/allo](https://github.com/gnacho/allo) |
+| ocnews, RSS reader for OpenCloud and Nextcloud News | [gnacho/ocnews-android](https://github.com/gnacho/ocnews-android) |
+| ocnotes, notes for OpenCloud and Nextcloud Notes | [gnacho/ocnotes-android](https://github.com/gnacho/ocnotes-android) |
+| ocphotos, photos for OpenCloud | [gnacho/ocphotos-android](https://github.com/gnacho/ocphotos-android) |
+
+## Add it to your F-Droid client
+
+In F-Droid, Droid-ify or Neo Store, add the repository
+
+```
+https://fdroid.cloudless.club/repo
+```
+
+with the fingerprint
+
+```
+A48781F4D34B36BD22F64093BEFD5AA184047E42388758EFD7167FD224176F4A
+```
+
+or, on the phone, open
+[this link](fdroidrepos://fdroid.cloudless.club/repo?fingerprint=A48781F4D34B36BD22F64093BEFD5AA184047E42388758EFD7167FD224176F4A).
+[fdroid.cloudless.club](https://fdroid.cloudless.club) has a QR code of it.
+
+Every app is the same APK as its GitHub release, signed with the same key
+(Allo serves its `fdroid` flavour, without the in-app updater), so an app
+installed from GitHub or Obtainium is updated from here without reinstalling.
+The repository key only signs the index; each app keeps its own key.
+
+## What is in this repository
+
+- `config.yml`: fdroidserver configuration. No secrets.
+- `apps.tsv`: the apps, their GitHub repository and the certificate every
+  release of each is signed with. An APK that does not match is refused.
+- `metadata/`: categories, licence, links and, for apps that have no fastlane
+  metadata of their own, summary, description and icon.
+- `publish.sh`: adds APKs, regenerates the index and uploads it.
+- `tools/vd2png.py`: renders an app's adaptive launcher icon to the PNG used
+  as its icon here.
+- `icon.png`, `icon.svg`: the repository icon.
+
+## Publishing a release
+
+After the GitHub release of the app:
+
+```sh
+uv tool install fdroidserver          # once
+./publish.sh github gnacho/ocnews-android
+./publish.sh deploy
+```
+
+Allo is added from its `fdroid` build, with its store texts and screenshots:
+
+```sh
+./publish.sh add path/to/composeApp-fdroid-release.apk \
+    --fastlane path/to/allo/fastlane/metadata/android
+./publish.sh deploy
+```
+
+The working directory with every APK served is `~/.local/share/cloudless-fdroid`
+(`CLOUDLESS_FDROID_STATE`). The repository keystore and its passwords are kept
+outside git: `~/.android-keys/cloudless-fdroid-repo.jks` and
+`~/.android-keys/cloudless-fdroid-repo.secrets` by default. Losing that key
+means every user has to remove the repository and add it again with a new
+fingerprint.
+
+## Adding an app
+
+Add a line to `apps.tsv` with its package, GitHub repository and the SHA-256
+of its signing certificate (`apksigner verify --print-certs`), a
+`metadata/<package>.yml`, and an icon at
+`metadata/<package>/en-US/images/icon.png` if the app has no fastlane metadata
+(`tools/vd2png.py <app>/src/main/res <png>`). Then `./publish.sh github ...`.
+
+## Where it is served
+
+CT 2111 on nodo2, `/opt/cloudless-fdroid`, through the `fdroid.cloudless.club`
+block of its Caddyfile. `deploy` unpacks the upload next to the live copy and
+swaps it in, so a client never reads an index that names an APK not uploaded
+yet.
+
+## License
+
+[AGPL-3.0-or-later](LICENSE). The apps keep their own licences.
