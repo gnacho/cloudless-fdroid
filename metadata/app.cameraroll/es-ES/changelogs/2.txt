@@ -1,0 +1,2 @@
+- La app se actualiza sola: busca versiones nuevas una vez al día, enseña los cambios e instala la actualización tras comprobar su sha256.
+- Desde la 1.0.0, esta actualización hay que instalarla a mano una vez.

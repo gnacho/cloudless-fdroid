@@ -1,0 +1,9 @@
+A gallery for the photos and videos on your phone, modelled on the gallery of Honor phones and written from scratch. It contains none of Honor's code and does not talk to any cloud.
+
+* Timeline, albums, favourites, trash, a private vault, a map, memories and a year in review.
+* Viewer with zoom, slideshow, EXIF details, histogram, sharing, renaming and printing.
+* Editor: crop, rotate, filters, colour adjustments, drawing, mosaic, text, borders and watermarks.
+* Collages, image sequences to MP4 and video trimming.
+* Home screen widget, and it can be picked by other apps to open, share or edit images.
+
+Features that need Honor's own services (generative AI, Honor Cloud, automatic face recognition) are not there. Needs Android 15 or newer.
