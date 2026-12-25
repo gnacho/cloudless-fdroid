@@ -1,0 +1,1 @@
+- The list preview reads a markdown table as its cells instead of showing pipes.
