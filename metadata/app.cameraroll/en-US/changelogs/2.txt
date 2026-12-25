@@ -1,0 +1,2 @@
+- The app updates itself: it checks for new releases once a day, shows what changed and installs the update after checking its sha256.
+- Coming from 1.0.0, this one update has to be installed by hand.

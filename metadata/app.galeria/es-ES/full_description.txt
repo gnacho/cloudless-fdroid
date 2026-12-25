@@ -1,0 +1,9 @@
+Una galería para las fotos y vídeos del móvil, al estilo de la galería de los móviles Honor y escrita desde cero. No lleva código de Honor ni habla con ninguna nube.
+
+* Cronología, álbumes, favoritas, papelera, un cofre privado, un mapa, recuerdos y un resumen anual.
+* Visor con zoom, presentación, datos EXIF, histograma, compartir, renombrar e imprimir.
+* Editor: recortar, girar, filtros, ajustes de color, dibujo, mosaico, texto, marcos y marcas de agua.
+* Collages, secuencias de imágenes a MP4 y recorte de vídeo.
+* Widget de escritorio, y otras apps pueden usarla para abrir, compartir o editar imágenes.
+
+Las funciones que dependen de servicios propios de Honor (IA generativa, Honor Cloud, reconocimiento automático de caras) no están. Necesita Android 15 o posterior.

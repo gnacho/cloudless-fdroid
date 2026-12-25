@@ -1,0 +1,2 @@
+- Las fotos se abren a resolución completa en el visor.
+- Los ajustes pasan a un menú Más arriba a la derecha de la cronología.

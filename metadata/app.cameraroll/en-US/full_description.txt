@@ -1,0 +1,10 @@
+A photo and video gallery for your phone that keeps its backups on your own server, over WebDAV, instead of somebody else's cloud.
+
+* Timeline grouped by day, and Memories: photos from this same day in past years.
+* Full-screen viewer with video, favourites, sharing, albums and a trash that empties itself after 30 days.
+* Search by file name, with photo and video filters.
+* Home screen widgets: Memories and a featured photo.
+* Sync with Nextcloud or OpenCloud: new photos go up to Fotos/YEAR/MONTH, photos added on the server come down, every 6 hours or when you ask.
+* Light and dark theme, in English and Spanish.
+
+The app checks its GitHub releases once a day for a newer version and can install it for you.

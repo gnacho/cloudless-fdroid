@@ -1,0 +1,10 @@
+Una galería de fotos y vídeos para el móvil que guarda las copias en tu propio servidor, por WebDAV, y no en la nube de otro.
+
+* Cronología agrupada por días, y Recuerdos: fotos de este mismo día en otros años.
+* Visor a pantalla completa con vídeo, favoritas, compartir, álbumes y una papelera que se vacía sola a los 30 días.
+* Búsqueda por nombre de fichero, con filtros de fotos y vídeos.
+* Widgets de escritorio: Recuerdos y una foto destacada.
+* Sincronización con Nextcloud u OpenCloud: las fotos nuevas suben a Fotos/AÑO/MES y las que añades en el servidor bajan, cada 6 horas o cuando lo pidas.
+* Tema claro y oscuro, en español e inglés.
+
+La app busca una versión nueva en sus releases de GitHub una vez al día y puede instalarla por ti.
