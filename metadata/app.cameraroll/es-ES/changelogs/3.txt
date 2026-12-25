@@ -1,0 +1,1 @@
+- Las fotos añadidas con el botón + conservan su nombre real (IMG_...) en vez de un número, así que la búsqueda por nombre las encuentra.

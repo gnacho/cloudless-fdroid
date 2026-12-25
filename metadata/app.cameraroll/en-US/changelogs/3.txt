@@ -1,0 +1,1 @@
+- Photos added with the + button keep their real file names (IMG_...) instead of a number, so search by name finds them.
