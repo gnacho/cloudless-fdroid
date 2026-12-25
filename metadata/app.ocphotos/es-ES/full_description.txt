@@ -1,0 +1,9 @@
+Cliente nativo de ocphotos, una app de fotos para OpenCloud al estilo de Nextcloud Memories.
+
+* Línea de tiempo agrupada por día y por mes.
+* Visor a pantalla completa con los detalles de la foto, favoritos, archivo, etiquetas y álbumes.
+* Recuerdos: tal día como hoy y momentos destacados.
+* Búsqueda, mapa de dónde se hicieron las fotos (OpenStreetMap), carpetas y duplicados.
+* Se guarda en el móvil y se sincroniza en segundo plano.
+
+La app también puede buscar una versión nueva en sus releases de GitHub cuando se lo pidas.

@@ -1,5 +1,10 @@
 # cloudless.club F-Droid repository
 
+<p align="center">
+  <a href="README.md">English</a> |
+  <a href="README.es.md">Español</a>
+</p>
+
 The F-Droid repository of the cloudless.club Android apps, built and signed by
 their developer:
 
@@ -39,7 +44,11 @@ The repository key only signs the index; each app keeps its own key.
 - `apps.tsv`: the apps, their GitHub repository and the certificate every
   release of each is signed with. An APK that does not match is refused.
 - `metadata/`: categories, licence, links and, for apps that have no fastlane
-  metadata of their own, summary, description and icon.
+  metadata of their own, summary, description, icon and screenshots. Texts
+  go in `<package>/<locale>/summary.txt` and `full_description.txt` (not in
+  the `.yml`: fdroidserver ignores the translations when the `.yml` has a
+  Summary or Description), screenshots in
+  `<package>/<locale>/images/phoneScreenshots/`.
 - `publish.sh`: adds APKs, regenerates the index and uploads it.
 - `tools/vd2png.py`: renders an app's adaptive launcher icon to the PNG used
   as its icon here.

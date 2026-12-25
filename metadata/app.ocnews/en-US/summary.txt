@@ -1,0 +1,1 @@
+RSS reader for OpenCloud and Nextcloud News servers

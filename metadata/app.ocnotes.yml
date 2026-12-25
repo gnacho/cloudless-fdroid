@@ -7,13 +7,3 @@ IssueTracker: https://github.com/gnacho/ocnotes-android/issues
 Changelog: https://github.com/gnacho/ocnotes-android/releases
 
 AutoName: ocnotes
-Summary: Markdown notes synced with OpenCloud or Nextcloud Notes
-Description: |-
-  Native client for ocnotes, the notes app for OpenCloud. It talks the Nextcloud Notes API, so it also works with any Nextcloud Notes server.
-
-  * Log in with your server address, user name and an app token.
-  * Works offline: notes are kept on the phone and synced in the background.
-  * Markdown editor with live formatting.
-  * Favourites and categories.
-
-  The app can also check its GitHub releases for a newer version when you ask it to.

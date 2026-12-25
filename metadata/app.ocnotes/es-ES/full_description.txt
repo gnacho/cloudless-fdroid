@@ -1,0 +1,9 @@
+Cliente nativo de ocnotes, la app de notas para OpenCloud. Usa la API de Nextcloud Notes, así que también funciona con cualquier servidor de Nextcloud Notes.
+
+* Inicio de sesión con la dirección del servidor, el usuario y un token de aplicación.
+* Funciona sin conexión: las notas se guardan en el móvil y se sincronizan en segundo plano.
+* Editor Markdown con formato en vivo y vista previa.
+* Favoritos, categorías y papelera.
+* En inglés y en español.
+
+La app también puede buscar una versión nueva en sus releases de GitHub cuando se lo pidas.
