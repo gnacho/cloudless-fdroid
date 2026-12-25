@@ -1,0 +1,1 @@
+- La app se actualiza sola: busca versiones nuevas una vez al día, enseña los cambios e instala la actualización tras comprobar su sha256.

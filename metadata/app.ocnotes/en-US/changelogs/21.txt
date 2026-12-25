@@ -1,0 +1,1 @@
+- The app updates itself: it checks for new releases once a day, shows what changed and installs the update after checking its sha256.

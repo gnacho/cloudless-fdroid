@@ -1,0 +1,3 @@
+- Status bar icons are readable on the light theme, and the photo viewer no longer sits under the status bar.
+- The Memories header says "On this day", "This month in past years" or "From your oldest photos".
+- The map opens framed on your photos instead of the middle of the ocean.

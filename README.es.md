@@ -48,8 +48,9 @@ la suya.
   metadatos de fastlane propios, resumen, descripción, icono y capturas. Los
   textos van en `<paquete>/<locale>/summary.txt` y `full_description.txt`
   (no en el `.yml`: fdroidserver ignora las traducciones si el `.yml` tiene
-  Summary o Description), y las capturas en
-  `<paquete>/<locale>/images/phoneScreenshots/`.
+  Summary o Description), las capturas en
+  `<paquete>/<locale>/images/phoneScreenshots/` y las novedades de la tienda en
+  `<paquete>/<locale>/changelogs/<versionCode>.txt`.
 - `publish.sh`: añade APK, regenera el índice y lo sube.
 - `tools/vd2png.py`: convierte el icono adaptativo de una app en el PNG que
   se usa aquí como icono.
@@ -57,7 +58,9 @@ la suya.
 
 ## Publicar una release
 
-Después de la release de la app en GitHub:
+Después de la release de la app en GitHub, escribe sus novedades en
+`metadata/<paquete>/{en-US,es-ES}/changelogs/<versionCode>.txt` (unas pocas
+líneas cortas, menos de 500 caracteres) y luego:
 
 ```sh
 uv tool install fdroidserver          # una vez

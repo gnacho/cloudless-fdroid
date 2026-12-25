@@ -1,0 +1,3 @@
+- Los iconos de la barra de estado se leen en el tema claro, y el visor de fotos ya no queda debajo de la barra.
+- La cabecera de Recuerdos dice "Tal día como hoy", "Este mes en otros años" o "De tus fotos más antiguas".
+- El mapa se abre encuadrado en tus fotos y no en mitad del océano.

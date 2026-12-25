@@ -1,0 +1,3 @@
+- Rejected credentials end the session and lead to the sign-in screen instead of a vague server error.
+- Settings scrolls, so every option is reachable.
+- Settings shows the installed version; tap it to copy it.

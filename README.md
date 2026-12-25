@@ -48,7 +48,8 @@ The repository key only signs the index; each app keeps its own key.
   go in `<package>/<locale>/summary.txt` and `full_description.txt` (not in
   the `.yml`: fdroidserver ignores the translations when the `.yml` has a
   Summary or Description), screenshots in
-  `<package>/<locale>/images/phoneScreenshots/`.
+  `<package>/<locale>/images/phoneScreenshots/`, and the store's What's new
+  in `<package>/<locale>/changelogs/<versionCode>.txt`.
 - `publish.sh`: adds APKs, regenerates the index and uploads it.
 - `tools/vd2png.py`: renders an app's adaptive launcher icon to the PNG used
   as its icon here.
@@ -56,7 +57,9 @@ The repository key only signs the index; each app keeps its own key.
 
 ## Publishing a release
 
-After the GitHub release of the app:
+After the GitHub release of the app, write its What's new in
+`metadata/<package>/{en-US,es-ES}/changelogs/<versionCode>.txt` (a few short
+lines, under 500 characters), then:
 
 ```sh
 uv tool install fdroidserver          # once

@@ -1,0 +1,2 @@
+- Los iconos de la barra de estado se leen en el tema claro y siguen la elección de claro u oscuro de Ajustes.
+- El consejo al iniciar sesión con un servidor que solo resuelve a direcciones privadas sale en el idioma de la app.

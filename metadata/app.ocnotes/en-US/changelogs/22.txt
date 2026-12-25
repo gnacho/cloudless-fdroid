@@ -1,0 +1,2 @@
+- The app is available in Spanish and follows the system language (or a per-app language on Android 13 and later).
+- Status bar and navigation bar icons are readable on the light theme.
