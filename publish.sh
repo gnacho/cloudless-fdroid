@@ -36,6 +36,7 @@ BT=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V 
 
 # Package -> expected signer, from apps.tsv.
 cert_of() { awk -F'\t' -v p="$1" '!/^#/ && $1==p {print $3}' "$ROOT/apps.tsv"; }
+source_of() { awk -F'\t' -v p="$1" '!/^#/ && $1==p {print $4}' "$ROOT/apps.tsv"; }
 pkg_of_repo() { awk -F'\t' -v r="$1" '!/^#/ && $2==r {print $1}' "$ROOT/apps.tsv"; }
 badging() { "$BT/aapt2" dump badging "$1" | sed -n 1p; }
 
@@ -69,7 +70,21 @@ update() {
         fi
         code=$(find "$STATE/repo" "$STATE/archive" -maxdepth 1 -name "${pkg}_*.apk" 2>/dev/null \
             | sed -n "s/.*_\([0-9]*\)\.apk$/\1/p" | sort -n | tail -1)
-        [ -n "$code" ] && printf '\nCurrentVersionCode: %s\n' "$code" >> "$STATE/metadata/$pkg.yml"
+        [ -n "$code" ] || continue
+        # fdroidserver only puts the changelog (whatsNew) into the index for the
+        # last entry of Builds, and moves to the archive any APK Builds does not
+        # list. Nothing is built here: the entries just name every APK served,
+        # oldest first. Not `disable:`, which makes update delete the APK.
+        builds=""
+        for apk in $(find "$STATE/repo" "$STATE/archive" -maxdepth 1 -name "${pkg}_*.apk" \
+            | sed -n "s/.*_\([0-9]*\)\.apk$/\1 &/p" | sort -n | cut -d' ' -f2); do
+            v=$(badging "$apk" | sed -n "s/.*versionName='\([^']*\)'.*/\1/p")
+            c=$(sed -n "s/.*_\([0-9]*\)\.apk$/\1/p" <<<"$apk")
+            builds+=$(printf '\n  - versionName: %s\n    versionCode: %s\n    commit: v%s' "$v" "$c" "$v")
+            name=$v
+        done
+        printf '\nCurrentVersion: %s\nCurrentVersionCode: %s\nBuilds:%s\n' "$name" "$code" "$builds" \
+            >> "$STATE/metadata/$pkg.yml"
     done
     (cd "$STATE" && fdroid update --pretty)
     fp=$(keytool -list -keystore "$CLOUDLESS_FDROID_KEYSTORE" -storepass "$FDROID_KEY_STORE_PASS" \
@@ -111,6 +126,10 @@ github() {
     local repo=$1 pkg tmp
     pkg=$(pkg_of_repo "$repo")
     [ -n "$pkg" ] || die "$repo is not listed in apps.tsv"
+    # The APK on GitHub Releases is not always the one for this repository:
+    # Allo attaches its `github` flavour, with the in-app updater, and is
+    # published here from its `fdroid` build with add --fastlane.
+    [ "$(source_of "$pkg")" = add ] && die "$pkg is published with add (its fdroid build and --fastlane), not from GitHub Releases"
     tmp=$(mktemp -d)
     trap 'rm -rf "$tmp"' RETURN
     gh release download -R "$repo" --pattern '*.apk' -D "$tmp"

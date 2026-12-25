@@ -65,7 +65,10 @@ uv tool install fdroidserver          # una vez
 ./publish.sh deploy
 ```
 
-Allo se añade desde su build `fdroid`, con sus textos y capturas de tienda:
+Allo se añade desde su build `fdroid`, con sus textos, capturas y changelogs de
+tienda. Su release de GitHub lleva la variante `github`, con el actualizador
+interno, así que `./publish.sh github gnacho/allo` se niega (columna `add` de
+`apps.tsv`):
 
 ```sh
 ./publish.sh add path/to/composeApp-fdroid-release.apk \
