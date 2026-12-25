@@ -11,9 +11,12 @@ firmadas por su desarrollador:
 | App | Código fuente |
 |-----|---------------|
 | Allo, un CRM personal | [gnacho/allo](https://github.com/gnacho/allo) |
+| CameraRoll, galería de fotos con copia en Nextcloud u OpenCloud | [gnacho/cameraroll](https://github.com/gnacho/cameraroll) |
+| Galería Kotlin, galería y editor de fotos locales | [gnacho/gallery](https://github.com/gnacho/gallery) |
 | ocnews, lector RSS para OpenCloud y Nextcloud News | [gnacho/ocnews-android](https://github.com/gnacho/ocnews-android) |
 | ocnotes, notas para OpenCloud y Nextcloud Notes | [gnacho/ocnotes-android](https://github.com/gnacho/ocnotes-android) |
 | ocphotos, fotos para OpenCloud | [gnacho/ocphotos-android](https://github.com/gnacho/ocphotos-android) |
+| revela, editor de fotos sin conexión estilo Snapseed | [gnacho/revela](https://github.com/gnacho/revela) |
 
 ## Añadirlo a tu cliente F-Droid
 
@@ -34,7 +37,7 @@ o, desde el móvil, abre
 En [fdroid.cloudless.club](https://fdroid.cloudless.club) tienes su código QR.
 
 Cada app es el mismo APK que su release de GitHub, firmado con la misma llave
-(de Allo se sirve su variante `fdroid`, sin el actualizador integrado), así
+(de Allo y revela se sirve su variante `fdroid`, sin el actualizador integrado), así
 que una app instalada desde GitHub u Obtainium se actualiza desde aquí sin
 reinstalar. La llave del repositorio solo firma el índice; cada app conserva
 la suya.
@@ -68,7 +71,7 @@ uv tool install fdroidserver          # una vez
 ./publish.sh deploy
 ```
 
-Allo se añade desde su build `fdroid`, con sus textos, capturas y changelogs de
+Allo y revela se añaden desde su build `fdroid`, con sus textos, capturas y changelogs de
 tienda. Su release de GitHub lleva la variante `github`, con el actualizador
 interno, así que `./publish.sh github gnacho/allo` se niega (columna `add` de
 `apps.tsv`):
