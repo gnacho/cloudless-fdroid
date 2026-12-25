@@ -1,0 +1,1 @@
+- Las fechas de la cronología y del visor siguen el idioma de la app.

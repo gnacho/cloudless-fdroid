@@ -1,0 +1,1 @@
+- The map finds your photos: the app asks once for the media location permission, which Android needs before it shows apps where a photo was taken.
