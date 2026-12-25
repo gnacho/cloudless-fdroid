@@ -1,0 +1,2 @@
+- Status bar icons are readable on the light theme, and follow the light/dark choice in Settings.
+- The login advice for a server that only resolves to private addresses is shown in the app language.

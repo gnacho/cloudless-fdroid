@@ -1,0 +1,2 @@
+- La app está en español y sigue el idioma del sistema (o el idioma propio de la app en Android 13 y posteriores).
+- Los iconos de la barra de estado y de navegación se leen en el tema claro.

@@ -1,0 +1,3 @@
+- Si el servidor rechaza las credenciales, se cierra la sesión y se lleva a la pantalla de entrada en vez de mostrar un error vago.
+- Ajustes se desplaza, así que se llega a todas las opciones.
+- Ajustes muestra la versión instalada; al tocarla se copia.
