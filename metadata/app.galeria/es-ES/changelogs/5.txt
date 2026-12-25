@@ -1,0 +1,1 @@
+- El mapa encuentra tus fotos: la app pide una vez el permiso de ubicación de los archivos, sin el que Android no deja ver dónde se hizo una foto.
