@@ -46,9 +46,10 @@ la suya.
   se firma cada release. Un APK que no coincida se rechaza.
 - `metadata/`: categorías, licencia, enlaces y, para las apps que no traen
   metadatos de fastlane propios, resumen, descripción, icono y capturas. Los
-  textos en inglés están en `<paquete>.yml`; los de otros idiomas van en
-  `<paquete>/<locale>/summary.txt` y `full_description.txt`, y las capturas
-  de cada idioma en `<paquete>/<locale>/images/phoneScreenshots/`.
+  textos van en `<paquete>/<locale>/summary.txt` y `full_description.txt`
+  (no en el `.yml`: fdroidserver ignora las traducciones si el `.yml` tiene
+  Summary o Description), y las capturas en
+  `<paquete>/<locale>/images/phoneScreenshots/`.
 - `publish.sh`: añade APK, regenera el índice y lo sube.
 - `tools/vd2png.py`: convierte el icono adaptativo de una app en el PNG que
   se usa aquí como icono.

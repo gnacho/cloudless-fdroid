@@ -7,14 +7,3 @@ IssueTracker: https://github.com/gnacho/ocphotos-android/issues
 Changelog: https://github.com/gnacho/ocphotos-android/releases
 
 AutoName: ocphotos
-Summary: Your photo library on your own OpenCloud server
-Description: |-
-  Native client for ocphotos, a photo app for OpenCloud in the style of Nextcloud Memories.
-
-  * Timeline grouped by day and month.
-  * Full-screen viewer with photo details, favourites, archive, tags and albums.
-  * Memories: on this day, and highlights.
-  * Search, a map of where photos were taken (OpenStreetMap), folders and duplicates.
-  * Kept on the phone and synced in the background.
-
-  The app can also check its GitHub releases for a newer version when you ask it to.

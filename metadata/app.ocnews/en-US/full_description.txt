@@ -1,0 +1,10 @@
+Native client for ocnews, the RSS reader for OpenCloud. It talks the Nextcloud News API, so it also works with any Nextcloud News server.
+
+* Log in with your server address, user name and an app token.
+* Works offline: folders, feeds and articles are kept on the phone and synced in the background, read and starred state included.
+* Feeds grouped in folders, with their icons.
+* Article list with thumbnails and an unread-only view.
+* Reader with star and read actions, and the original page one tap away.
+* Add feeds, or import them from an OPML file.
+
+The app can also check its GitHub releases for a newer version when you ask it to.

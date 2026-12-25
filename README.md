@@ -44,10 +44,11 @@ The repository key only signs the index; each app keeps its own key.
 - `apps.tsv`: the apps, their GitHub repository and the certificate every
   release of each is signed with. An APK that does not match is refused.
 - `metadata/`: categories, licence, links and, for apps that have no fastlane
-  metadata of their own, summary, description, icon and screenshots. The
-  English texts are in `<package>.yml`; other languages go in
-  `<package>/<locale>/summary.txt` and `full_description.txt`, and the
-  screenshots of each language in `<package>/<locale>/images/phoneScreenshots/`.
+  metadata of their own, summary, description, icon and screenshots. Texts
+  go in `<package>/<locale>/summary.txt` and `full_description.txt` (not in
+  the `.yml`: fdroidserver ignores the translations when the `.yml` has a
+  Summary or Description), screenshots in
+  `<package>/<locale>/images/phoneScreenshots/`.
 - `publish.sh`: adds APKs, regenerates the index and uploads it.
 - `tools/vd2png.py`: renders an app's adaptive launcher icon to the PNG used
   as its icon here.
