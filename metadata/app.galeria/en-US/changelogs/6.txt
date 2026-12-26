@@ -1,0 +1,6 @@
+- Zoom in the viewer: pinch, drag and double tap.
+- Edited photos are saved at full resolution and keep their date, location and camera data.
+- Private vault: hidden from screenshots and recent apps, locks when you leave, and plays videos straight from the encrypted file.
+- Favorites and Trash list only their own items.
+- The photo picker returns the type that was asked for.
+- Rotating the screen no longer closes the viewer.
