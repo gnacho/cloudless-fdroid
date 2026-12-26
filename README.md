@@ -41,6 +41,9 @@ Every app is the same APK as its GitHub release, signed with the same key
 installed from GitHub or Obtainium is updated from here without reinstalling.
 The repository key only signs the index; each app keeps its own key.
 
+Betas are published too, in the Beta release channel: the client only offers
+them if you turn on unstable or beta updates.
+
 ## What is in this repository
 
 - `config.yml`: fdroidserver configuration. No secrets.
@@ -80,6 +83,16 @@ updater, so `./publish.sh github gnacho/allo` refuses (the `add` column of
     --fastlane path/to/allo/fastlane/metadata/android
 ./publish.sh deploy
 ```
+
+### Betas
+
+A release whose versionName contains `-alpha`, `-beta` or `-rc` (for example
+`0.2.6-beta1`) is published the same way, with its own higher versionCode. The
+recommended version stays on the newest stable release: everything above it
+goes to the Beta release channel, which the client only offers to users who
+turn on unstable or beta updates in its settings. The next stable release
+needs a versionCode above the beta's. A beta is not attached to a GitHub
+release: an app with an in-app updater would offer it to everyone.
 
 The working directory with every APK served is `~/.local/share/cloudless-fdroid`
 (`CLOUDLESS_FDROID_STATE`). The repository keystore and its passwords are kept
