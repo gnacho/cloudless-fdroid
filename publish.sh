@@ -68,21 +68,36 @@ update() {
             rm -rf "${STATE:?}/metadata/$pkg"
             cp -R "$ROOT/metadata/$pkg" "$STATE/metadata/$pkg"
         fi
-        code=$(find "$STATE/repo" "$STATE/archive" -maxdepth 1 -name "${pkg}_*.apk" 2>/dev/null \
-            | sed -n "s/.*_\([0-9]*\)\.apk$/\1/p" | sort -n | tail -1)
-        [ -n "$code" ] || continue
-        # fdroidserver only puts the changelog (whatsNew) into the index for the
-        # last entry of Builds, and moves to the archive any APK Builds does not
-        # list. Nothing is built here: the entries just name every APK served,
-        # oldest first. Not `disable:`, which makes update delete the APK.
-        builds=""
+        # Every APK served, oldest first, as "versionCode versionName".
+        local served=""
         for apk in $(find "$STATE/repo" "$STATE/archive" -maxdepth 1 -name "${pkg}_*.apk" \
             | sed -n "s/.*_\([0-9]*\)\.apk$/\1 &/p" | sort -n | cut -d' ' -f2); do
             v=$(badging "$apk" | sed -n "s/.*versionName='\([^']*\)'.*/\1/p")
             c=$(sed -n "s/.*_\([0-9]*\)\.apk$/\1/p" <<<"$apk")
-            builds+=$(printf '\n  - versionName: %s\n    versionCode: %s\n    commit: v%s' "$v" "$c" "$v")
-            name=$v
+            served+="$c $v"$'\n'
         done
+        [ -n "$served" ] || continue
+        # Beta channel: the recommended version (CurrentVersionCode) is the newest
+        # stable one. A versionName with -alpha, -beta or -rc is a pre-release;
+        # fdroidserver marks every version above CurrentVersionCode with the Beta
+        # release channel, and the client only offers those to users who turn on
+        # unstable/beta updates. An app with only pre-releases recommends its newest.
+        local cur
+        cur=$(grep -viE -- '-(alpha|beta|rc)' <<<"$served" | sed '/^$/d' | tail -1)
+        [ -n "$cur" ] || cur=$(sed '/^$/d' <<<"$served" | tail -1)
+        local code=${cur%% *} name=${cur#* }
+        # The CurrentVersionCode entry goes last: when an app's whatsNew is not
+        # per version, fdroidserver attaches it to the last entry of Builds only
+        # (index.py), and a beta listed last would carry the stable's notes. With
+        # per-version fastlane changelogs (revela) each version keeps its own.
+        # fdroidserver also moves to the archive any APK Builds does not list. Nothing is built here: the entries just name every APK served.
+        # Not `disable:`, which makes update delete the APK.
+        builds=""
+        while read -r c v; do
+            [ -n "$c" ] && [ "$c" != "$code" ] || continue
+            builds+=$(printf '\n  - versionName: %s\n    versionCode: %s\n    commit: v%s' "$v" "$c" "$v")
+        done <<<"$served"
+        builds+=$(printf '\n  - versionName: %s\n    versionCode: %s\n    commit: v%s' "$name" "$code" "$name")
         printf '\nCurrentVersion: %s\nCurrentVersionCode: %s\nBuilds:%s\n' "$name" "$code" "$builds" \
             >> "$STATE/metadata/$pkg.yml"
     done
