@@ -1,6 +1,7 @@
 - Zoom en el visor: pellizco, arrastre y doble toque.
-- Las fotos editadas se guardan a resolución completa y conservan fecha, ubicación y datos de cámara.
-- Cofre privado: no sale en capturas ni en apps recientes, se bloquea al salir y reproduce los vídeos desde el fichero cifrado.
+- Las fotos editadas conservan resolución, fecha, ubicación y datos de cámara.
+- Cofre privado: no sale en capturas ni en recientes, se bloquea al salir y reproduce vídeos desde el fichero cifrado.
+- Vídeos: control de velocidad ya visible, girar conserva posición y velocidad, y se pausan al salir.
 - Favoritos y Papelera muestran solo sus elementos.
-- El selector de fotos devuelve el tipo que se le pide.
-- Girar la pantalla ya no cierra el visor.
+- Girar ya no cierra el visor.
+- Cerrar la búsqueda vuelve a mostrar todo.
