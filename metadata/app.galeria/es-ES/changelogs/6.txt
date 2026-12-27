@@ -1,7 +1,6 @@
+- Cofre privado: abrirlo pide ahora la huella o el bloqueo de pantalla. Al configurarlo verás un código de recuperación, guárdalo. Admite vídeos grandes y no sale en capturas.
 - Zoom en el visor: pellizco, arrastre y doble toque.
 - Las fotos editadas conservan resolución, fecha, ubicación y datos de cámara.
-- Cofre privado: no sale en capturas ni en recientes, se bloquea al salir y reproduce vídeos desde el fichero cifrado.
-- Vídeos: control de velocidad ya visible, girar conserva posición y velocidad, y se pausan al salir.
+- Vídeos: girar conserva posición y velocidad, y se pausan al salir.
 - Favoritos y Papelera muestran solo sus elementos.
 - Girar ya no cierra el visor.
-- Cerrar la búsqueda vuelve a mostrar todo.

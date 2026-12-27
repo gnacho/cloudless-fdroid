@@ -1,7 +1,6 @@
+- Private vault: opening it now needs your fingerprint or screen lock. You get a recovery code when you set it up, keep it safe. Large videos fit, and it is hidden from screenshots.
 - Zoom in the viewer: pinch, drag and double tap.
 - Edited photos keep full resolution, date, location and camera data.
-- Private vault: hidden from screenshots and recent apps, locks when you leave, plays videos from the encrypted file.
-- Videos: speed control no longer covered, rotating keeps position and speed, playback pauses when you leave.
+- Videos: rotating keeps position and speed, and playback pauses when you leave.
 - Favorites and Trash list only their own items.
 - Rotating no longer closes the viewer.
-- Closing the search shows the whole library again.
