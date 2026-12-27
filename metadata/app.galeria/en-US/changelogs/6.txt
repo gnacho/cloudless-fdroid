@@ -1,0 +1,6 @@
+- The editor no longer closes the app when you finish a stroke or a mosaic.
+- Private vault: opening it now needs your fingerprint or screen lock. Keep the recovery code it gives you. Large videos fit, and screenshots are blocked.
+- Zoom in the viewer: pinch, drag and double tap.
+- Edited photos keep full resolution, date, location and camera data.
+- Videos: rotating keeps position and speed, and playback pauses when you leave.
+- Favorites and Trash list only their own items.

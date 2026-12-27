@@ -1,0 +1,6 @@
+- El editor ya no cierra la app al terminar un trazo o un mosaico.
+- Cofre privado: abrirlo pide ahora la huella o el bloqueo de pantalla. Al configurarlo verás un código de recuperación, guárdalo. Admite vídeos grandes y no sale en capturas.
+- Zoom en el visor: pellizco, arrastre y doble toque.
+- Las fotos editadas conservan resolución, fecha, ubicación y datos de cámara.
+- Vídeos: girar conserva posición y velocidad, y se pausan al salir.
+- Favoritos y Papelera muestran solo sus elementos.
