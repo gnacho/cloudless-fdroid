@@ -1,0 +1,2 @@
+- El visor muestra un indicador de carga en vez de "No se encontró la foto" durante unos segundos.
+- Las fotos HEIC se ven a pantalla completa mediante la vista previa JPEG.
