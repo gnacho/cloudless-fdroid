@@ -1,0 +1,1 @@
+- Signing in to a server on your local network works on Android 17: the app now asks for the local network permission.
