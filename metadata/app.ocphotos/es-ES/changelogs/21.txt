@@ -1,0 +1,1 @@
+- Ajustes: elige las carpetas de fotos que se escanean y las subcarpetas que se ignoran, con un selector de carpetas.\n- Acerca de: versión, enlace al código fuente y licencia.\n
