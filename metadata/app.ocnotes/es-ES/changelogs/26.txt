@@ -1,0 +1,1 @@
+- Iniciar sesión en un servidor de la red local ya funciona en Android 17: la app pide el permiso de acceso a la red local.
