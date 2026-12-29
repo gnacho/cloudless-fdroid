@@ -1,0 +1,1 @@
+- Las miniaturas se piden unas pocas a la vez, así las cuadrículas de fotos HEIC cargan de forma fiable.\n
