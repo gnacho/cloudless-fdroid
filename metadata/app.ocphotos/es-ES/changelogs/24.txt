@@ -1,0 +1,1 @@
+- El menú lateral ocupa como máximo el 80% del ancho de la pantalla (360dp en pantallas anchas).\n

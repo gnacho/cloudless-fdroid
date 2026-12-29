@@ -1,0 +1,1 @@
+- The navigation drawer takes at most 80% of the screen width (360dp on wide screens).\n
