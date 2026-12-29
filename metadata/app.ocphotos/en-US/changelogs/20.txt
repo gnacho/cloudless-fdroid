@@ -1,0 +1,2 @@
+- The viewer shows a loading spinner instead of "Photo not found" for a few seconds.
+- HEIC photos display full screen via the JPEG preview.
