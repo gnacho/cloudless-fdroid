@@ -1,0 +1,1 @@
+- Syncing works again on large libraries: stale photos are removed in small batches instead of failing with "Something went wrong".
