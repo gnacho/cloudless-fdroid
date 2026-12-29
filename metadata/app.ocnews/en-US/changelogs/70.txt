@@ -1,0 +1,4 @@
+- Unread articles and local articles in the drawer, with counts.
+- Folders collapse with a chevron; feeds show only unread articles.
+- Wide drawer (90%) without handle; feed options on long press (rename, delete, move, notifications, open with).
+- Per-feed notifications for new articles.

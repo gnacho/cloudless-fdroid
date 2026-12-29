@@ -1,0 +1,4 @@
+- Artículos sin leer y artículos locales en el menú, con contador.
+- Las carpetas se pliegan con un chevron; los blogs muestran solo artículos no leídos.
+- Menú lateral al 90% sin rueda; opciones del feed al mantener pulsado (renombrar, eliminar, mover, notificaciones, abrir con).
+- Notificaciones por feed para artículos nuevos.
