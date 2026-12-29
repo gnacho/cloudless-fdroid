@@ -1,0 +1,1 @@
+- La sincronización vuelve a funcionar en bibliotecas grandes: las fotos obsoletas se borran por lotes en vez de fallar con "Algo ha ido mal".
