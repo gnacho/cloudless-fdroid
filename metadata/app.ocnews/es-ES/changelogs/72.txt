@@ -1,0 +1,4 @@
+- Nueva opción para traer el artículo completo por defecto, igual que en la web.
+- Cerrar sesión desde el menú lateral.
+- La lista recuerda el scroll al volver del lector y se reinicia al cambiar de vista.
+- Menú del lector más compacto y estado vacío animado.
