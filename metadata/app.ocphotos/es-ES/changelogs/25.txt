@@ -1,0 +1,1 @@
+- El actualizador de la app ya no pasa por el aviso de Google "analizar esta app".\n- Al guardar las carpetas de fotos se muestra "Actualizando la biblioteca..." hasta que termina el escaneo.\n
