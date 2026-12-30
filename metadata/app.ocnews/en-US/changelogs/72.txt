@@ -1,0 +1,4 @@
+- New option to fetch the full article by default, matching the web app.
+- Log out from the drawer.
+- The list remembers its scroll position after reading and resets when you change view.
+- More compact reader menu and a new animated empty state.
