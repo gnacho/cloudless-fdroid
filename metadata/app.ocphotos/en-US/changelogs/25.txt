@@ -1,0 +1,1 @@
+- The in-app updater no longer goes through the Google "analyse this app" prompt.\n- Saving the photo folders shows "Updating the library..." until the scan finishes.\n
