@@ -1,0 +1,7 @@
+- Canal de actualizaciones en Ajustes: Estable o Dev (builds de prueba).
+- Copia de cámara: cada carpeta del móvil va a la carpeta de OpenCloud que elijas.
+- Nueva pantalla Resumen con "Tal día como hoy".
+- El mapa agrupa lugares por zoom y abre sus fotos en cuadrícula.
+- Visor: desliza por la lista de origen, doble toque amplía, un toque oculta las barras.
+- Descargas en Pictures/ocphotos.
+- Línea de tiempo más rápida, sin login fugaz al abrir.

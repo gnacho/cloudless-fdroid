@@ -1,0 +1,7 @@
+- Update channel in Settings: Stable or Dev (test builds).
+- Camera backup: each phone folder goes to the OpenCloud folder you choose.
+- New Summary screen with an "On this day" carousel.
+- Map groups places by zoom and opens a place's photos in a grid.
+- Viewer: swipes stay in the list you opened, double tap to zoom, tap to hide the bars, errors are shown.
+- Downloads go to Pictures/ocphotos.
+- Faster timeline, no sign-in flash at start, sync interval applied.
