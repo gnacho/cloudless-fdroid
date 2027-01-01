@@ -78,12 +78,12 @@ update() {
         done
         [ -n "$served" ] || continue
         # Beta channel: the recommended version (CurrentVersionCode) is the newest
-        # stable one. A versionName with -alpha, -beta or -rc is a pre-release;
+        # stable one. A versionName with -alpha, -beta, -rc or -dev is a pre-release;
         # fdroidserver marks every version above CurrentVersionCode with the Beta
         # release channel, and the client only offers those to users who turn on
         # unstable/beta updates. An app with only pre-releases recommends its newest.
         local cur
-        cur=$(grep -viE -- '-(alpha|beta|rc)' <<<"$served" | sed '/^$/d' | tail -1)
+        cur=$(grep -viE -- '-(alpha|beta|rc|dev)' <<<"$served" | sed '/^$/d' | tail -1)
         [ -n "$cur" ] || cur=$(sed '/^$/d' <<<"$served" | tail -1)
         local code=${cur%% *} name=${cur#* }
         # The CurrentVersionCode entry goes last: when an app's whatsNew is not
