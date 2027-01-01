@@ -1,1 +1,1 @@
-- Thumbnails are requested a few at a time, so grids of HEIC photos load reliably.\n
+- Thumbnails are requested a few at a time, so grids of HEIC photos load reliably.

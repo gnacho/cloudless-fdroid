@@ -1,1 +1,2 @@
-- Settings: choose the photo folders to scan and the subfolders to ignore, with a folder picker.\n- About: version, source code link and license.\n
+- Settings: choose the photo folders to scan and the subfolders to ignore, with a folder picker.
+- About: version, source code link and license.

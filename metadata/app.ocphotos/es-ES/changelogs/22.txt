@@ -1,1 +1,2 @@
-- El menú lateral hace scroll: Ajustes y Cerrar sesión son accesibles en pantallas bajas.\n- Ajustes carga las carpetas de fotos en cuanto la sesión está lista.\n
+- El menú lateral hace scroll: Ajustes y Cerrar sesión son accesibles en pantallas bajas.
+- Ajustes carga las carpetas de fotos en cuanto la sesión está lista.
