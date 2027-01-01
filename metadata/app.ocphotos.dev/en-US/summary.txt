@@ -1,0 +1,1 @@
+Test builds of ocphotos, installed next to the stable app

@@ -1,0 +1,12 @@
+# Test channel of ocphotos (gnacho/ocphotos-android#116): the `dev` build type,
+# package app.ocphotos.dev, signed with its own key and added with
+# `./publish.sh add` from scripts/publish-dev.sh of that repository.
+Categories:
+  - Gallery
+License: AGPL-3.0-only
+AuthorName: gnacho
+SourceCode: https://github.com/gnacho/ocphotos-android
+IssueTracker: https://github.com/gnacho/ocphotos-android/issues
+Changelog: https://github.com/gnacho/ocphotos-android/blob/main/CHANGELOG.md
+
+AutoName: ocphotos dev

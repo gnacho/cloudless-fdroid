@@ -1,0 +1,3 @@
+Canal de pruebas de ocphotos, el cliente de fotos para OpenCloud. Aquí se publica cada build en pruebas antes de llegar a una release, así que puede fallar.
+
+Se instala junto a la ocphotos estable (paquete app.ocphotos.dev) y se actualiza sola desde este repositorio. Para el uso diario, instala ocphotos.

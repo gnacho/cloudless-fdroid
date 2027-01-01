@@ -16,6 +16,7 @@ their developer:
 | ocnews, RSS reader for OpenCloud and Nextcloud News | [gnacho/ocnews-android](https://github.com/gnacho/ocnews-android) |
 | ocnotes, notes for OpenCloud and Nextcloud Notes | [gnacho/ocnotes-android](https://github.com/gnacho/ocnotes-android) |
 | ocphotos, photos for OpenCloud | [gnacho/ocphotos-android](https://github.com/gnacho/ocphotos-android) |
+| ocphotos dev, test builds of ocphotos (can break) | [gnacho/ocphotos-android](https://github.com/gnacho/ocphotos-android) |
 | revela, offline photo editor in the style of Snapseed | [gnacho/revela](https://github.com/gnacho/revela) |
 
 ## Add it to your F-Droid client

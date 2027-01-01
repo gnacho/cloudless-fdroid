@@ -1,0 +1,3 @@
+Test channel of ocphotos, the OpenCloud photo client. Every build under test is published here before it reaches a release, so it can be broken.
+
+It installs next to the stable ocphotos (package app.ocphotos.dev) and updates itself from this repository. For everyday use, install ocphotos instead.
