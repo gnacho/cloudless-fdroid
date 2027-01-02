@@ -11,7 +11,6 @@ their developer:
 | App | Source |
 |-----|--------|
 | Allo, a personal CRM | [gnacho/allo](https://github.com/gnacho/allo) |
-| CameraRoll, photo gallery that backs up to Nextcloud or OpenCloud | [gnacho/cameraroll](https://github.com/gnacho/cameraroll) |
 | Kotlin Gallery, local gallery and photo editor | [gnacho/gallery](https://github.com/gnacho/gallery) |
 | ocnews, RSS reader for OpenCloud and Nextcloud News | [gnacho/ocnews-android](https://github.com/gnacho/ocnews-android) |
 | ocnotes, notes for OpenCloud and Nextcloud Notes | [gnacho/ocnotes-android](https://github.com/gnacho/ocnotes-android) |

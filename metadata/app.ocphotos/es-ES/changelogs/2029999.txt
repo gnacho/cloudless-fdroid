@@ -1,0 +1,2 @@
+- Si Android rechaza una actualización, el actualizador explica por qué en vez de no hacer nada.
+- El selector de la copia de cámara llama "Almacenamiento interno" a la raíz del móvil.

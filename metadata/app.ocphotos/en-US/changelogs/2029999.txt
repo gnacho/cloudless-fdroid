@@ -1,0 +1,2 @@
+- If Android refuses an update, the updater says why instead of doing nothing.
+- The camera backup picker names the phone storage root "Internal storage".

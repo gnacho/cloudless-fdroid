@@ -11,7 +11,6 @@ firmadas por su desarrollador:
 | App | Código fuente |
 |-----|---------------|
 | Allo, un CRM personal | [gnacho/allo](https://github.com/gnacho/allo) |
-| CameraRoll, galería de fotos con copia en Nextcloud u OpenCloud | [gnacho/cameraroll](https://github.com/gnacho/cameraroll) |
 | Galería Kotlin, galería y editor de fotos locales | [gnacho/gallery](https://github.com/gnacho/gallery) |
 | ocnews, lector RSS para OpenCloud y Nextcloud News | [gnacho/ocnews-android](https://github.com/gnacho/ocnews-android) |
 | ocnotes, notas para OpenCloud y Nextcloud Notes | [gnacho/ocnotes-android](https://github.com/gnacho/ocnotes-android) |
